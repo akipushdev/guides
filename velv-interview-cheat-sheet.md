@@ -25,7 +25,7 @@
 >
 > I led backend teams on **AWS** building high-load data pipelines that processed massive datasets, fed them into **ML services**, and exposed APIs for our products - such as **InfluencEye**, an ML-powered influencer discovery platform for **Instagram and TikTok**.
 >
-> On the business side, I **personally initiated and led the shift from manual contracts to a self-serve card-based payment model** - which drove strong revenue growth, made the platform **profitable**, and funded its further expansion.
+> On the business side, I **personally initiated and led the shift from manual contracts to a self-serve card-based payment model** - which drove strong revenue growth and made the platform **profitable**.
 
 ### 4. REDCap Cloud / Pfizer (Data Pipelines + K8s + BI)
 > Next, I wanted to go even deeper into **data engineering for massive platforms**, so I studied distributed data technologies and joined **REDCap Cloud**, a certified platform for clinical trials.
