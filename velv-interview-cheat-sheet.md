@@ -30,7 +30,7 @@
 ### 4. REDCap Cloud / Pfizer (Data Pipelines + K8s + BI)
 > Next, I wanted to go even deeper into **data engineering for massive platforms**, so I studied distributed data technologies and joined **REDCap Cloud**, a certified platform for clinical trials.
 >
-> I was hired to rebuild and architect a powerful new **BI and reporting platform for Pfizer** - designed to handle **500 million records** across **thousands of clinical trials** using a **ClickHouse database**, deployed on **Kubernetes (AWS EKS)**.
+> I was hired to rebuild and architect a powerful new **BI and reporting platform for Pfizer** - designed to handle **500 million records** across **thousands of clinical trials**, with **ClickHouse** as the analytical database and the whole platform deployed on **Kubernetes (AWS EKS)**.
 >
 > I led the team building this system: a real-time pipeline (PostgreSQL, Kafka Connect, Debezium CDC) with strict **role-based access**, **data accuracy**, **regulatory compliance**, and **fault tolerance** - and we successfully launched it into **live clinical trials**.
 
