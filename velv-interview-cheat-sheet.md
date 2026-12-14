@@ -44,7 +44,7 @@
 >
 > Since **Java, Spring Boot, and full-stack web development** are where my hands are deeply trained, I feel super comfortable and fast on these projects - while also bringing hands-on experience in **AI automation, RAG, and multi-agent systems** if your clients ever need it.
 >
-> On top of that, I practice **AI-Driven Development** using tools like **Claude Code** and **Google Antigravity** to build structured **agentic workflows, shared team skills, and automated documentation** - delivering reliably at high speed with proactive and clear communication across the team.
+> On top of that, I practice **AI-Driven Development** using **Claude Code** and **Google Antigravity** - building agentic feature pipelines with **automated testing, code reviews, documentation, shared team skills, and Jira / Confluence / Slack integrations** to deliver fast with proactive team communication.
 
 ---
 
