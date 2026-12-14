@@ -67,7 +67,7 @@
 > Across my past projects - from InData Labs and REDCap Cloud to Lorefue - I regularly delivered features end-to-end, from backend APIs to frontend updates and new pages. I've worked across different TypeScript frameworks, including React, so frontend work has always been part of my scope. And today, with AI coding tools, building and adapting frontend interfaces is fast and straightforward for me.
 
 **How do you handle B2B contracting?**
-> I work 100% dedicated in the WET/CET timezone and contract via my EU-registered partner company in Poland (EU VAT) under a standard B2B subcontracting agreement.
+> I work full-time during European business hours and contract through my partner company in Poland (EU VAT) under a standard B2B agreement.
 
 ---
 
