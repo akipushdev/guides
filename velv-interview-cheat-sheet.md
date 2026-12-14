@@ -22,9 +22,13 @@
 > Across products like *InfluencEye* and *NoginX*, we built **Java/Spring microservices**, search engines, external APIs, and billing - and I initiated and delivered the shift from manual contracts to a **self-serve card-based payment and checkout model**, which drove **+80% product revenue**.
 
 ### 4. REDCap Cloud / Pfizer (Data Pipelines + K8s + BI)
-> Then for over 4 years, I worked at **REDCap Cloud**, a certified clinical trial platform used by **Pfizer**.
+> Then for over 4 years, I worked at **REDCap Cloud**, a certified platform for clinical trials.
 >
-> I led the architecture of a real-time analytics platform: streaming data from PostgreSQL via **Kafka Connect and Debezium CDC** into **ClickHouse** and **Apache Superset** on **Kubernetes** - loading a **500-million-record initial snapshot in 2 to 3 hours** and cutting report latency down to **3 to 5 seconds**.
+> The platform was expecting massive data scale from **Pfizer** - around **500 million records** across **thousands of clinical trials** - so I led the architecture of a new **BI and reporting platform** powered by **ClickHouse, Apache Superset, and Kubernetes**.
+>
+> I built a high-throughput pipeline (PostgreSQL, Kafka Connect, Debezium CDC) that **ingests and denormalizes data in real time**, integrates with our **main platform's authorization**, and enforces strict **role-based access** so each user only sees the reports they are allowed to access.
+>
+> We also focused heavily on **data accuracy, regulatory compliance** (for data access and storage), and building a **fault-tolerant system** - helping clinical teams analyze trial results fast and make critical decisions on whether a drug moves forward.
 
 ### 5. Softgreat / Lorefue (Full-Stack + Production AI)
 > More recently at **Softgreat**, I shifted into production AI engineering and full-stack architecture, leading the development of **Lorefue** - a single-tenant B2B GenAI and GenBI platform for logistics companies.
@@ -44,7 +48,7 @@
 1. **Intro:** 15+ yrs Java/Spring Boot/Cloud/Full-Stack + 1 yr AI/LLM/RAG/Agents.
 2. **OK.RU:** 40M DAU, Java Game API (140M users, 10K apps), anti-spam (-80% spam, +6% CTR).
 3. **Wargaming (7+ yrs):** Lead (5-7 eng), AWS, Java/Spring, self-serve card checkout (**+80% revenue**).
-4. **REDCap / Pfizer (4+ yrs):** Java + Kafka Connect/Debezium CDC -> ClickHouse + Apache Superset on K8s (500M in 2-3h, 3-5s latency).
+4. **REDCap / Pfizer (4+ yrs):** 500M records, thousands of trials, ClickHouse + Superset + K8s, real-time CDC + RBAC, data accuracy, compliance & fault-tolerant system.
 5. **Softgreat / Lorefue (2026):** React/TS portal + Keycloak SSO + FastAPI/LangGraph/MCP + Pre-Retrieval RBAC & evals.
 6. **Closer:** Full E2E ownership, fast in Java/Spring + AI-first delivery (Claude Code) + proactive team communication.
 
