@@ -28,13 +28,11 @@
 > On the business side, I **personally initiated and led the shift from manual contracts to a self-serve card-based payment model** - which drove strong revenue growth, made the platform **profitable**, and funded its further expansion.
 
 ### 4. REDCap Cloud / Pfizer (Data Pipelines + K8s + BI)
-> Then for over 4 years, I worked at **REDCap Cloud**, a certified platform for clinical trials.
+> Next, I wanted to go even deeper into **data engineering for massive platforms**, so I studied distributed data technologies and joined **REDCap Cloud**, a certified platform for clinical trials.
 >
-> The platform was expecting massive data scale from **Pfizer** - around **500 million records** across **thousands of clinical trials** - so I led the architecture of a new **BI and reporting platform** powered by **ClickHouse, Apache Superset, and Kubernetes**.
+> I was hired to rebuild and architect a powerful new **BI and reporting platform for Pfizer** - designed to handle **500 million records** across **thousands of clinical trials** using **ClickHouse, Apache Superset, and Kubernetes**.
 >
-> I built a high-throughput pipeline (PostgreSQL, Kafka Connect, Debezium CDC) that **ingests and denormalizes data in real time**, integrates with our **main platform's authorization**, and enforces strict **role-based access** so each user only sees the reports they are allowed to access.
->
-> We also focused heavily on **data accuracy, regulatory compliance** (for data access and storage), and building a **fault-tolerant system** - helping clinical teams analyze trial results fast and make critical decisions on whether a drug moves forward.
+> I led the team building this system: a real-time pipeline (PostgreSQL, Kafka Connect, Debezium CDC) with strict **role-based access**, **data accuracy**, **regulatory compliance**, and **fault tolerance** - and we successfully launched it into **live clinical trials**.
 
 ### 5. Softgreat / Lorefue (Full-Stack + Production AI)
 > More recently at **Softgreat**, I shifted into production AI engineering and full-stack architecture, leading the development of **Lorefue** - a single-tenant B2B GenAI and GenBI platform for logistics companies.
@@ -54,7 +52,7 @@
 1. **Intro:** 15+ yrs Java/Spring Boot/Cloud Systems/Full-Stack + 1 yr AI/LLM/RAG/Agents.
 2. **OK.RU:** Lead on Java Game API (40M DAU, 140M users, 10K apps) -> Smart Notification Engine (dynamic limits by user engagement, **+40% CTR**).
 3. **Wargaming (7+ yrs):** AI/ML & Big Data teams on AWS -> *InfluencEye* (IG/TikTok) -> led shift to self-serve card payments (**profitable & growing**).
-4. **REDCap / Pfizer (4+ yrs):** 500M records, thousands of trials, ClickHouse + Superset + K8s, real-time CDC + RBAC, data accuracy, compliance & fault-tolerant system.
+4. **REDCap / Pfizer (4+ yrs):** Deeper into big data -> led team building Pfizer BI/reporting (500M records, ClickHouse + Superset + K8s, CDC + RBAC, compliance) -> launched in live trials.
 5. **Softgreat / Lorefue (2026):** React/TS portal + Keycloak SSO + FastAPI/LangGraph/MCP + Pre-Retrieval RBAC & evals.
 6. **Closer:** Full E2E ownership + **AI-Driven Development** (Claude Code, Google Antigravity, agentic workflows, shared skills) + proactive team communication.
 
