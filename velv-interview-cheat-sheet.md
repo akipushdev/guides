@@ -9,7 +9,7 @@
 ### 1. Intro
 > Hi António! Nice to meet you. Let me give you a quick overview of my background.
 >
-> I'm a **Senior/Lead Backend & Full-Stack Engineer (Java, Spring Boot, Cloud)** with over **15 years** of experience, and over the past year I've also been actively building **AI automation, LLM, RAG, and multi-agent systems**.
+> I'm a **Senior/Lead Backend & Full-Stack Engineer (Java, Spring Boot, Cloud Systems)** with over **15 years** of experience, and over the past year I've also been actively building **AI automation, LLM, RAG, and multi-agent systems**.
 
 ### 2. Odnoklassniki (Lead on High-Load API Platform)
 > My high-load journey started at **Odnoklassniki**, one of Europe's largest social networks with **40 million daily active users**.
@@ -49,7 +49,7 @@
 ---
 
 ## 2. Quick Skeleton (Keywords Only)
-1. **Intro:** 15+ yrs Java/Spring Boot/Cloud/Full-Stack + 1 yr AI/LLM/RAG/Agents.
+1. **Intro:** 15+ yrs Java/Spring Boot/Cloud Systems/Full-Stack + 1 yr AI/LLM/RAG/Agents.
 2. **OK.RU:** Lead on Java Game API (40M DAU, 140M users, 10K apps) -> ML-based targeted notifications (**+40% CTR**).
 3. **Wargaming (7+ yrs):** AI/ML & Big Data teams on AWS -> *InfluencEye* (IG/TikTok) -> led shift to self-serve card payments (**profitable & growing**).
 4. **REDCap / Pfizer (4+ yrs):** 500M records, thousands of trials, ClickHouse + Superset + K8s, real-time CDC + RBAC, data accuracy, compliance & fault-tolerant system.
