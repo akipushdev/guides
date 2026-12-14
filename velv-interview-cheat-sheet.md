@@ -1,25 +1,29 @@
-# Interview Cheat Sheet (90-Sec Pitch & Q&A)
+# Interview Cheat Sheet (Pitch & Q&A)
 
 > Teleprompter-style sheet for quick reading during the screening call.
 
 ---
 
-## 1. 90-Second Intro Pitch (Read or Paraphrase)
+## 1. Intro Pitch (Read or Paraphrase)
 
 ### 1. Intro
-> Hi! Nice to meet you. Let me give you a quick 90-second overview of my background.
+> Hi António! Nice to meet you. Let me give you a quick overview of my background.
 >
 > I'm a **Senior/Lead Backend & Full-Stack Engineer (Java, Spring Boot, Cloud)** with over **15 years** of experience, and over the past year I've also been actively building **AI automation, LLM, RAG, and multi-agent systems**.
 
-### 2. Odnoklassniki (High-Load Java)
-> My high-load journey started at **Odnoklassniki**, one of Europe's largest social networks with **40 million DAU**.
+### 2. Odnoklassniki (Lead on High-Load API Platform)
+> My high-load journey started at **Odnoklassniki**, one of Europe's largest social networks with **40 million daily active users**.
 >
-> I engineered the core **Java Game API** serving **140 million users** and **10,000 third-party apps**, and built an adaptive anti-spam notification engine that **cut spam by 80%** and **boosted CTR by 6%**.
+> I worked as a **Lead Developer on the core Java Game API platform** during a period of rapid growth, scaling it to serve **140 million users** and **10,000 third-party apps**.
+>
+> One project I'm especially proud of was an **ML-based smart notification and filtering engine** - instead of apps blasting messages to everyone, it delivered targeted notifications, **cutting spam and boosting CTR by 40%**.
 
-### 3. Wargaming / InData Labs (Java + Cloud + Self-Serve Billing)
-> After that, at **Wargaming (InData Labs)**, I spent over 7 years as a **Staff Engineer and Team Lead**, leading backend teams of **5 to 7 engineers** on **AWS**.
+### 3. Wargaming / InData Labs (AI/ML Data Engineering + Self-Serve Billing)
+> After that, at **Wargaming (InData Labs)**, I spent over 7 years as a **Staff Engineer and Team Lead**, working at the intersection of **backend engineering, Big Data, and AI/ML**.
 >
-> Across products like *InfluencEye* and *NoginX*, we built **Java/Spring microservices**, search engines, external APIs, and billing - and I initiated and delivered the shift from manual contracts to a **self-serve card-based payment and checkout model**, which drove **+80% product revenue**.
+> I led backend teams on **AWS** building high-load data pipelines that processed massive datasets, fed them into **ML services**, and exposed APIs for our products - such as **InfluencEye**, an ML-powered influencer discovery platform for **Instagram and TikTok**.
+>
+> On the business side, I **personally initiated and led the shift from manual contracts to a self-serve card-based payment model** - which drove strong revenue growth, made the platform **profitable**, and funded its further expansion.
 
 ### 4. REDCap Cloud / Pfizer (Data Pipelines + K8s + BI)
 > Then for over 4 years, I worked at **REDCap Cloud**, a certified platform for clinical trials.
@@ -35,22 +39,22 @@
 >
 > We built a **role-based web portal and Agentic Workspace** (TypeScript/React UI, FastAPI, Keycloak SSO) that connects CRM, ERP, and corporate documents via **LangGraph and MCP**, with strict Pre-Retrieval RBAC, PII protection, and automated evals.
 
-### 6. Closer
+### 6. Closer (E2E Ownership + AI-Driven Development)
 > My core strength is **full end-to-end ownership** - from system design and frontend-backend API contracts to cloud deployment and production metrics.
 >
 > Since **Java, Spring Boot, and full-stack web development** are where my hands are deeply trained, I feel super comfortable and fast on these projects - while also bringing hands-on experience in **AI automation, RAG, and multi-agent systems** if your clients ever need it.
 >
-> On top of that, I work in an **AI-first engineering workflow** (using tools like Claude Code) to ship and deliver tasks very fast, and I'm proactive and transparent when collaborating with product, frontend, and DevOps teams.
+> On top of that, I practice **AI-Driven Development** using tools like **Claude Code** and **Google Antigravity** - not just for fast coding, but building structured **agentic workflows, shared team skills, and automated documentation** to deliver reliably at high speed, with proactive and clear communication across the team.
 
 ---
 
 ## 2. Quick Skeleton (Keywords Only)
 1. **Intro:** 15+ yrs Java/Spring Boot/Cloud/Full-Stack + 1 yr AI/LLM/RAG/Agents.
-2. **OK.RU:** 40M DAU, Java Game API (140M users, 10K apps), anti-spam (-80% spam, +6% CTR).
-3. **Wargaming (7+ yrs):** Lead (5-7 eng), AWS, Java/Spring, self-serve card checkout (**+80% revenue**).
+2. **OK.RU:** Lead on Java Game API (40M DAU, 140M users, 10K apps) -> ML-based targeted notifications (**+40% CTR**).
+3. **Wargaming (7+ yrs):** AI/ML & Big Data teams on AWS -> *InfluencEye* (IG/TikTok) -> led shift to self-serve card payments (**profitable & growing**).
 4. **REDCap / Pfizer (4+ yrs):** 500M records, thousands of trials, ClickHouse + Superset + K8s, real-time CDC + RBAC, data accuracy, compliance & fault-tolerant system.
 5. **Softgreat / Lorefue (2026):** React/TS portal + Keycloak SSO + FastAPI/LangGraph/MCP + Pre-Retrieval RBAC & evals.
-6. **Closer:** Full E2E ownership, fast in Java/Spring + AI-first delivery (Claude Code) + proactive team communication.
+6. **Closer:** Full E2E ownership + **AI-Driven Development** (Claude Code, Google Antigravity, agentic workflows, shared skills) + proactive team communication.
 
 ---
 
