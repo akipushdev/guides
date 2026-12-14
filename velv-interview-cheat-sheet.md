@@ -35,6 +35,8 @@
 > My core strength is **full end-to-end ownership** - from system design and frontend-backend API contracts to cloud deployment and production metrics.
 >
 > Since **Java, Spring Boot, and full-stack web development** are where my hands are deeply trained, I feel super comfortable and fast on these projects - while also bringing hands-on experience in **AI automation, RAG, and multi-agent systems** if your clients ever need it.
+>
+> On top of that, I work in an **AI-first engineering workflow** (using tools like Claude Code) to ship and deliver tasks very fast, and I'm proactive and transparent when collaborating with product, frontend, and DevOps teams.
 
 ---
 
@@ -44,7 +46,7 @@
 3. **Wargaming (7+ yrs):** Lead (5-7 eng), AWS, Java/Spring, self-serve card checkout (**+80% revenue**).
 4. **REDCap / Pfizer (4+ yrs):** Java + Kafka Connect/Debezium CDC -> ClickHouse + Apache Superset on K8s (500M in 2-3h, 3-5s latency).
 5. **Softgreat / Lorefue (2026):** React/TS portal + Keycloak SSO + FastAPI/LangGraph/MCP + Pre-Retrieval RBAC & evals.
-6. **Closer:** Full E2E ownership, fast in Java/Spring + AI-ready.
+6. **Closer:** Full E2E ownership, fast in Java/Spring + AI-first delivery (Claude Code) + proactive team communication.
 
 ---
 
