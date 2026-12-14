@@ -64,7 +64,7 @@
 > Java and Spring Boot are my 12+ year core foundation (OK.RU, Wargaming, REDCap Cloud). Actually, I started using Python back at Wargaming (InData Labs), where we built services in both Java and Python. Now on Lorefue I use Python because the modern agentic AI ecosystem is Python-first - while jumping back into a Java and Spring codebase is completely natural for me.
 
 **What is your experience with React / Angular?**
-> My main strength is backend and systems architecture, though I regularly collaborate with frontend teams on API contracts, state/auth flows (Keycloak/JWT), and build full-stack web UIs in TypeScript/React when needed. I'm comfortable reading and contributing across both frontend and backend.
+> Across my past projects - from InData Labs and REDCap Cloud to Lorefue - I regularly delivered features end-to-end, from backend APIs to frontend updates and new pages. I've worked across different TypeScript frameworks, including React, so frontend work has always been part of my scope. And today, with AI coding tools, building and adapting frontend interfaces is fast and straightforward for me.
 
 **How do you handle B2B contracting?**
 > I work 100% dedicated in the WET/CET timezone and contract via my EU-registered partner company in Poland (EU VAT) under a standard B2B subcontracting agreement.
