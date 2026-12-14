@@ -42,7 +42,7 @@
 ### 6. Closer (E2E Ownership + AI-Driven Development)
 > My core strength is **full end-to-end ownership** - from understanding the business problem and designing the architecture to backend, frontend, cloud deployment, and production monitoring.
 >
-> Since **Java, Spring Boot, and full-stack web development** are where my hands are deeply trained, I feel super comfortable and fast on these projects - while also bringing hands-on experience in **AI automation, RAG, and multi-agent systems** if your clients ever need it.
+> Since **Java, Spring Boot, and full-stack web development** are where my hands are deeply trained, I feel super comfortable and fast on these projects - while also bringing hands-on experience in **AI automation, RAG, and multi-agent systems**.
 >
 > On top of that, I practice **AI-Driven Development** using **Claude Code** and **Google Antigravity** - building agentic feature pipelines with **automated testing, code reviews, documentation, shared team skills, and Jira / Confluence / Slack integrations** to deliver fast with proactive team communication.
 
