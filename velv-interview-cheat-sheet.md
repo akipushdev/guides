@@ -44,7 +44,7 @@
 >
 > **Java, Spring Boot, and full-stack web** are my main background, so I feel very comfortable and fast on these projects - while also bringing hands-on experience in **AI automation, RAG, and multi-agent systems**.
 >
-> On top of that, I practice **AI-Driven Development** using **Claude Code** and **Google Antigravity** - building agentic feature pipelines with **automated testing, code reviews, documentation, shared team skills, and Jira / Confluence / Slack integrations** to deliver fast with proactive team communication.
+> On top of that, I practice **AI-Driven Development** using **Claude Code** and **Google Antigravity** - automating **tests, code reviews, and docs** across **Jira, Confluence, and Slack** to deliver fast with clear team communication.
 
 ---
 
