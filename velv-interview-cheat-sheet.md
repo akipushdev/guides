@@ -9,7 +9,7 @@
 ### 1. Intro
 > Hi António! Nice to meet you. Let me give you a quick overview of my background.
 >
-> I'm a **Senior/Lead Backend & Full-Stack Engineer (Java, Spring Boot, Python, Cloud Systems)** with over **15 years** of experience, and over the past year I've also been actively building **AI automation, LLM, RAG, and multi-agent systems**.
+> I'm a **Lead Full-Stack Engineer** with over **15 years** of experience, and over the past year I've also been actively building **AI automation, LLM, RAG, and multi-agent systems**.
 
 ### 2. Odnoklassniki (Lead on High-Load API Platform)
 > My high-load journey started at **Odnoklassniki**, one of Europe's largest social networks with **40 million daily active users**.
@@ -23,7 +23,7 @@
 ### 3. Wargaming / InData Labs (AI/ML Data Engineering + Self-Serve Billing)
 > After that, at **Wargaming (InData Labs)**, I spent over 7 years as a **Staff Engineer and Team Lead**, combining **backend engineering, Big Data, and AI/ML**.
 >
-> I led backend teams on **AWS** building high-load data pipelines that handled huge datasets, sent them to **ML models**, and built APIs for our products - such as **InfluencEye**, an ML-powered influencer discovery platform for **Instagram and TikTok**.
+> I led **Java** teams on **AWS** building high-load data pipelines that handled huge datasets, sent them to **ML models**, and built **APIs and web UI** for our products - such as **InfluencEye**, an ML-powered influencer discovery platform for **Instagram and TikTok**.
 >
 > On the business side, I **led the move from manual contracts to online card payments** - which grew revenue and made the product **profitable**.
 
@@ -32,7 +32,7 @@
 >
 > I was hired to rebuild and design a powerful new **BI and reporting platform for Pfizer** - built to handle **500 million** records across **thousands of clinical trials**, with **ClickHouse** as the analytical database.
 >
-> I led the team building this system in **Java and Spring Boot**: a real-time pipeline (**PostgreSQL, Kafka Connect, Debezium CDC**) deployed on **Kubernetes (AWS EKS)** with **monitoring, autoscaling, strict access control, and high data accuracy** - and we successfully launched it into **live clinical trials**.
+> I led the team building this system in **Java and Spring Boot** - from the real-time pipeline (**PostgreSQL, Kafka Connect, Debezium CDC**) to the **reporting UI** - deployed on **Kubernetes (AWS EKS)** with **monitoring, autoscaling, strict access control, and high data accuracy** - and we successfully launched it into **live clinical trials**.
 
 ### 5. Softgreat / Lorefue (Full-Stack + Production AI)
 > More recently at **Softgreat**, I shifted into production AI engineering and full-stack architecture, leading the development of **Lorefue** - a **B2B AI platform** for logistics companies.
