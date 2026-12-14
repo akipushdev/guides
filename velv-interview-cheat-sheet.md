@@ -16,7 +16,9 @@
 >
 > I worked as a **Lead Developer on the core Java Game API platform** during a period of rapid growth, scaling it to serve **140 million users** and **10,000 third-party apps**.
 >
-> One project I'm especially proud of was an **ML-based smart notification and filtering engine** - instead of apps blasting messages to everyone, it delivered targeted notifications, **cutting spam and boosting CTR by 40%**.
+> One of my strongest and highest-impact projects for the platform was a **Smart Notification Engine** for app-to-user messages.
+>
+> I designed and delivered an engine that enabled targeted notification delivery and **dynamically adjusted sending limits based on user engagement** - which greatly reduced unwanted spam and **boosted notification CTR by 40%**.
 
 ### 3. Wargaming / InData Labs (AI/ML Data Engineering + Self-Serve Billing)
 > After that, at **Wargaming (InData Labs)**, I spent over 7 years as a **Staff Engineer and Team Lead**, working at the intersection of **backend engineering, Big Data, and AI/ML**.
@@ -50,7 +52,7 @@
 
 ## 2. Quick Skeleton (Keywords Only)
 1. **Intro:** 15+ yrs Java/Spring Boot/Cloud Systems/Full-Stack + 1 yr AI/LLM/RAG/Agents.
-2. **OK.RU:** Lead on Java Game API (40M DAU, 140M users, 10K apps) -> ML-based targeted notifications (**+40% CTR**).
+2. **OK.RU:** Lead on Java Game API (40M DAU, 140M users, 10K apps) -> Smart Notification Engine (dynamic limits by user engagement, **+40% CTR**).
 3. **Wargaming (7+ yrs):** AI/ML & Big Data teams on AWS -> *InfluencEye* (IG/TikTok) -> led shift to self-serve card payments (**profitable & growing**).
 4. **REDCap / Pfizer (4+ yrs):** 500M records, thousands of trials, ClickHouse + Superset + K8s, real-time CDC + RBAC, data accuracy, compliance & fault-tolerant system.
 5. **Softgreat / Lorefue (2026):** React/TS portal + Keycloak SSO + FastAPI/LangGraph/MCP + Pre-Retrieval RBAC & evals.
