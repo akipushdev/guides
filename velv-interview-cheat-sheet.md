@@ -30,7 +30,7 @@
 ### 4. REDCap Cloud / Pfizer (Data Pipelines + K8s + BI)
 > Next, I wanted to go even deeper into **data engineering for massive platforms**, so I studied distributed data technologies and joined **REDCap Cloud**, a certified platform for clinical trials.
 >
-> I was hired to rebuild and architect a powerful new **BI and reporting platform for Pfizer** - designed to handle **500 million records** across **thousands of clinical trials** using **ClickHouse, Apache Superset, and Kubernetes**.
+> I was hired to rebuild and architect a powerful new **BI and reporting platform for Pfizer** - designed to handle **500 million records** across **thousands of clinical trials** using a **ClickHouse database**, deployed on **Kubernetes (AWS EKS)**.
 >
 > I led the team building this system: a real-time pipeline (PostgreSQL, Kafka Connect, Debezium CDC) with strict **role-based access**, **data accuracy**, **regulatory compliance**, and **fault tolerance** - and we successfully launched it into **live clinical trials**.
 
@@ -52,7 +52,7 @@
 1. **Intro:** 15+ yrs Java/Spring Boot/Cloud Systems/Full-Stack + 1 yr AI/LLM/RAG/Agents.
 2. **OK.RU:** Lead on Java Game API (40M DAU, 140M users, 10K apps) -> Smart Notification Engine (dynamic limits by user engagement, **+40% CTR**).
 3. **Wargaming (7+ yrs):** AI/ML & Big Data teams on AWS -> *InfluencEye* (IG/TikTok) -> led shift to self-serve card payments (**profitable & growing**).
-4. **REDCap / Pfizer (4+ yrs):** Deeper into big data -> led team building Pfizer BI/reporting (500M records, ClickHouse + Superset + K8s, CDC + RBAC, compliance) -> launched in live trials.
+4. **REDCap / Pfizer (4+ yrs):** Deeper into big data -> led team building Pfizer BI/reporting (500M records, ClickHouse + K8s on AWS EKS, CDC + RBAC, compliance) -> launched in live trials.
 5. **Softgreat / Lorefue (2026):** React/TS portal + Keycloak SSO + FastAPI/LangGraph/MCP + Pre-Retrieval RBAC & evals.
 6. **Closer:** Full E2E ownership + **AI-Driven Development** (Claude Code, Google Antigravity, agentic workflows, shared skills) + proactive team communication.
 
