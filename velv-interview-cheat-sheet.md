@@ -9,7 +9,7 @@
 ### 1. Intro
 > Hi António! Nice to meet you. Let me give you a quick overview of my background.
 >
-> I'm a **Senior/Lead Backend & Full-Stack Engineer (Java, Spring Boot, Cloud Systems)** with over **15 years** of experience, and over the past year I've also been actively building **AI automation, LLM, RAG, and multi-agent systems**.
+> I'm a **Senior/Lead Backend & Full-Stack Engineer (Java, Spring Boot, Python, Cloud Systems)** with over **15 years** of experience, and over the past year I've also been actively building **AI automation, LLM, RAG, and multi-agent systems**.
 
 ### 2. Odnoklassniki (Lead on High-Load API Platform)
 > My high-load journey started at **Odnoklassniki**, one of Europe's largest social networks with **40 million daily active users**.
@@ -30,9 +30,9 @@
 ### 4. REDCap Cloud / Pfizer (Data Pipelines + K8s + BI)
 > Next, I wanted to go even deeper into **data engineering for massive platforms**, so I studied distributed data technologies and joined **REDCap Cloud**, a certified platform for clinical trials.
 >
-> I was hired to rebuild and design a powerful new **BI and reporting platform for Pfizer** - built to handle **500 million** records across **thousands of clinical trials**, with **ClickHouse** as the analytical database and the whole platform deployed on **Kubernetes (AWS EKS)**.
+> I was hired to rebuild and design a powerful new **BI and reporting platform for Pfizer** - built to handle **500 million** records across **thousands of clinical trials**, with **ClickHouse** as the analytical database.
 >
-> I led the team building this system: a real-time pipeline (PostgreSQL, Kafka Connect, Debezium CDC) with **strict access control, high data accuracy, and a reliable, compliant system** - and we successfully launched it into **live clinical trials**.
+> I led the team building this system in **Java and Spring Boot**: a real-time pipeline (**PostgreSQL, Kafka Connect, Debezium CDC**) deployed on **Kubernetes (AWS EKS)** with **monitoring, autoscaling, strict access control, and high data accuracy** - and we successfully launched it into **live clinical trials**.
 
 ### 5. Softgreat / Lorefue (Full-Stack + Production AI)
 > More recently at **Softgreat**, I shifted into production AI engineering and full-stack architecture, leading the development of **Lorefue** - a **B2B AI platform** for logistics companies.
