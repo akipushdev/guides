@@ -21,28 +21,28 @@
 > I designed and delivered an engine that enabled targeted notification delivery and **dynamically adjusted sending limits based on user engagement** - which greatly reduced unwanted spam and **boosted notification CTR by 40%**.
 
 ### 3. Wargaming / InData Labs (AI/ML Data Engineering + Self-Serve Billing)
-> After that, at **Wargaming (InData Labs)**, I spent over 7 years as a **Staff Engineer and Team Lead**, working at the intersection of **backend engineering, Big Data, and AI/ML**.
+> After that, at **Wargaming (InData Labs)**, I spent over 7 years as a **Staff Engineer and Team Lead**, combining **backend engineering, Big Data, and AI/ML**.
 >
-> I led backend teams on **AWS** building high-load data pipelines that processed massive datasets, fed them into **ML services**, and exposed APIs for our products - such as **InfluencEye**, an ML-powered influencer discovery platform for **Instagram and TikTok**.
+> I led backend teams on **AWS** building high-load data pipelines that handled huge datasets, sent them to **ML models**, and built APIs for our products - such as **InfluencEye**, an ML-powered influencer discovery platform for **Instagram and TikTok**.
 >
-> On the business side, I **personally initiated and led the shift from manual contracts to a self-serve card-based payment model** - which drove strong revenue growth and made the platform **profitable**.
+> On the business side, I **led the move from manual contracts to online card payments** - which grew revenue and made the product **profitable**.
 
 ### 4. REDCap Cloud / Pfizer (Data Pipelines + K8s + BI)
 > Next, I wanted to go even deeper into **data engineering for massive platforms**, so I studied distributed data technologies and joined **REDCap Cloud**, a certified platform for clinical trials.
 >
-> I was hired to rebuild and architect a powerful new **BI and reporting platform for Pfizer** - designed to handle **500 million records** across **thousands of clinical trials**, with **ClickHouse** as the analytical database and the whole platform deployed on **Kubernetes (AWS EKS)**.
+> I was hired to rebuild and design a powerful new **BI and reporting platform for Pfizer** - built to handle **500 million** records across **thousands of clinical trials**, with **ClickHouse** as the analytical database and the whole platform deployed on **Kubernetes (AWS EKS)**.
 >
-> I led the team building this system: a real-time pipeline (PostgreSQL, Kafka Connect, Debezium CDC) with strict **role-based access**, **data accuracy**, **regulatory compliance**, and **fault tolerance** - and we successfully launched it into **live clinical trials**.
+> I led the team building this system: a real-time pipeline (PostgreSQL, Kafka Connect, Debezium CDC) with **strict access control, high data accuracy, and a reliable, compliant system** - and we successfully launched it into **live clinical trials**.
 
 ### 5. Softgreat / Lorefue (Full-Stack + Production AI)
-> More recently at **Softgreat**, I shifted into production AI engineering and full-stack architecture, leading the development of **Lorefue** - a single-tenant B2B GenAI and GenBI platform for logistics companies.
+> More recently at **Softgreat**, I shifted into production AI engineering and full-stack architecture, leading the development of **Lorefue** - a **B2B AI platform** for logistics companies.
 >
-> We built a **role-based web portal and Agentic Workspace** (TypeScript/React UI, FastAPI, Keycloak SSO) that connects CRM, ERP, and corporate documents via **LangGraph and MCP**, with strict Pre-Retrieval RBAC, PII protection, and automated evals.
+> We built a **role-based web portal and Agentic Workspace** (TypeScript/React UI, FastAPI, Keycloak SSO) that connects CRM, ERP, and corporate documents via **LangGraph and MCP**, with **strict access control, data privacy, and automated testing**.
 
 ### 6. Closer (E2E Ownership + AI-Driven Development)
-> My core strength is **full end-to-end ownership** - from understanding the business problem and designing the architecture to backend, frontend, cloud deployment, and production monitoring.
+> My main strength is **owning projects end-to-end** - from understanding the business problem and designing the architecture to backend, frontend, cloud deployment, and production monitoring.
 >
-> Since **Java, Spring Boot, and full-stack web development** are where my hands are deeply trained, I feel super comfortable and fast on these projects - while also bringing hands-on experience in **AI automation, RAG, and multi-agent systems**.
+> **Java, Spring Boot, and full-stack web** are my main background, so I feel very comfortable and fast on these projects - while also bringing hands-on experience in **AI automation, RAG, and multi-agent systems**.
 >
 > On top of that, I practice **AI-Driven Development** using **Claude Code** and **Google Antigravity** - building agentic feature pipelines with **automated testing, code reviews, documentation, shared team skills, and Jira / Confluence / Slack integrations** to deliver fast with proactive team communication.
 
