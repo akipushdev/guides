@@ -40,7 +40,7 @@
 > We built a **role-based web portal and Agentic Workspace** (TypeScript/React UI, FastAPI, Keycloak SSO) that connects CRM, ERP, and corporate documents via **LangGraph and MCP**, with strict Pre-Retrieval RBAC, PII protection, and automated evals.
 
 ### 6. Closer (E2E Ownership + AI-Driven Development)
-> My core strength is **full end-to-end ownership** - from system design and frontend-backend API contracts to cloud deployment and production metrics.
+> My core strength is **full end-to-end ownership** - from understanding the business problem and designing the architecture to backend, frontend, cloud deployment, and production monitoring.
 >
 > Since **Java, Spring Boot, and full-stack web development** are where my hands are deeply trained, I feel super comfortable and fast on these projects - while also bringing hands-on experience in **AI automation, RAG, and multi-agent systems** if your clients ever need it.
 >
