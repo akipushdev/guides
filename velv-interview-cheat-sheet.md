@@ -61,7 +61,7 @@
 ## 3. Quick Answers to Likely Questions
 
 **Why Python/AI recently if this role is Java/Spring?**
-> Java and Spring are my 12+ year core foundation (OK.RU, Wargaming, REDCap Cloud). In 2026 I added Python for AI orchestration on Lorefue, while still designing cloud backends, REST APIs, and full-stack web portals. Switching back to a Java/Spring codebase is effortless for me.
+> Java and Spring Boot are my 12+ year core foundation (OK.RU, Wargaming, REDCap Cloud). Actually, I started using Python back at Wargaming (InData Labs), where we built services in both Java and Python. Now on Lorefue I use Python because the modern agentic AI ecosystem is Python-first - while jumping back into a Java and Spring codebase is completely natural for me.
 
 **What is your experience with React / Angular?**
 > My main strength is backend and systems architecture, though I regularly collaborate with frontend teams on API contracts, state/auth flows (Keycloak/JWT), and build full-stack web UIs in TypeScript/React when needed. I'm comfortable reading and contributing across both frontend and backend.
